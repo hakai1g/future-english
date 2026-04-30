@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Future English 🚀</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sky: #6EC6F5;
+    --sun: #FFD93D;
+    --grass: #6BCB77;
+    --coral: #FF6B6B;
+    --purple: #A855F7;
+    --navy: #1E2A5E;
+    --white: #FFFFFF;
+    --cream: #FFF8EC;
+    --card-shadow: 0 8px 0 rgba(0,0,0,0.12);
+    --card-shadow-hover: 0 4px 0 rgba(0,0,0,0.12);
+    --radius: 24px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--cream);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ===== HEADER ===== */
+  header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header-bg {
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Ccircle cx='20' cy='20' r='15' fill='rgba(255,255,255,0.05)'/%3E%3Ccircle cx='80' cy='60' r='25' fill='rgba(255,255,255,0.04)'/%3E%3Ccircle cx='50' cy='80' r='10' fill='rgba(255,255,255,0.06)'/%3E%3C/svg%3E");
+  }
+
+  .header-inner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 32px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo-icon {
+    width: 52px; height: 52px;
+    background: var(--sun);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+    box-shadow: 0 4px 0 #c8a000;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  .logo-text {
+    font-family: 'Fredoka One', cursive;
+    font-size: 28px;
+    color: white;
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.2);
+    line-height: 1;
+  }
+
+  .logo-text span { color: var(--sun); }
+
+  .xp-bar-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 50px;
+    padding: 8px 16px;
+  }
+
+  .xp-label {
+    color: white;
+    font-weight: 800;
+    font-size: 13px;
+  }
+
+  .xp-bar {
+    width: 120px;
+    height: 12px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 99px;
+    overflow: hidden;
+  }
+
+  .xp-fill {
+    height: 100%;
+    background: var(--sun);
+    border-radius: 99px;
+    width: 45%;
+    transition: width 0.8s ease;
+  }
+
+  .stars {
+    color: var(--sun);
+    font-size: 14px;
+    font-weight: 900;
+  }
+
+  /* ===== NAV TABS ===== */
+  nav {
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    padding: 0 16px;
+    border-bottom: 3px solid #eee;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+
+  .tab {
+    padding: 14px 20px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 15px;
+    color: #999;
+    cursor: pointer;
+    border-bottom: 4px solid transparent;
+    transition: all 0.2s;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .tab:hover { color: var(--purple); }
+  .tab.active {
+    color: var(--purple);
+    border-bottom-color: var(--purple);
+  }
+
+  /* ===== SECTIONS ===== */
+  .section { display: none; padding: 28px 20px 60px; max-width: 960px; margin: 0 auto; }
+  .section.active { display: block; }
+
+  /* ===== HOME ===== */
+  .welcome-banner {
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    color: white;
+    margin-bottom: 28px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+  }
+
+  .welcome-banner::after {
+    content: '🌟';
+    position: absolute;
+    right: 24px; top: 50%;
+    transform: translateY(-50%);
+    font-size: 64px;
+    opacity: 0.3;
+  }
+
+  .welcome-banner h2 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 26px;
+    margin-bottom: 6px;
+  }
+
+  .welcome-banner p { font-size: 15px; opacity: 0.9; }
+
+  .section-title {
+    font-family: 'Fredoka One', cursive;
+    font-size: 22px;
+    color: var(--navy);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 22px 18px;
+    cursor: pointer;
+    box-shadow: var(--card-shadow);
+    transition: all 0.15s;
+    text-align: center;
+    position: relative;
+    border: 3px solid transparent;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 0 rgba(0,0,0,0.12);
+  }
+
+  .card:active {
+    transform: translateY(2px);
+    box-shadow: var(--card-shadow-hover);
+  }
+
+  .card-emoji { font-size: 48px; margin-bottom: 10px; display: block; }
+  .card-title {
+    font-family: 'Fredoka One', cursive;
+    font-size: 18px;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .card-sub { font-size: 12px; color: #999; font-weight: 600; }
+
+  .card.purple { border-color: var(--purple); }
+  .card.coral  { border-color: var(--coral); }
+  .card.green  { border-color: var(--grass); }
+  .card.blue   { border-color: var(--sky); }
+  .card.yellow { border-color: var(--sun); }
+
+  .badge {
+    position: absolute;
+    top: -8px; right: -8px;
+    background: var(--coral);
+    color: white;
+    font-size: 11px;
+    font-weight: 900;
+    padding: 3px 8px;
+    border-radius: 99px;
+    box-shadow: 0 2px 0 rgba(0,0,0,0.2);
+  }
+
+  /* ===== VOCABULARY ===== */
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 14px;
+  }
+
+  .vocab-card {
+    background: white;
+    border-radius: 20px;
+    padding: 18px 12px;
+    text-align: center;
+    box-shadow: var(--card-shadow);
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 3px solid #eee;
+  }
+
+  .vocab-card:hover {
+    transform: translateY(-3px) rotate(-1deg);
+    border-color: var(--purple);
+  }
+
+  .vocab-emoji { font-size: 42px; margin-bottom: 8px; }
+  .vocab-en {
+    font-family: 'Fredoka One', cursive;
+    font-size: 17px;
+    color: var(--navy);
+  }
+
+  .vocab-pt {
+    font-size: 12px;
+    color: #aaa;
+    font-weight: 700;
+    margin-top: 2px;
+  }
+
+  .vocab-category {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+
+  .cat-btn {
+    padding: 8px 18px;
+    border-radius: 99px;
+    border: 2.5px solid #ddd;
+    background: white;
+    font-family: 'Fredoka One', cursive;
+    font-size: 14px;
+    color: #999;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .cat-btn.active, .cat-btn:hover {
+    background: var(--purple);
+    border-color: var(--purple);
+    color: white;
+  }
+
+  /* ===== QUIZ ===== */
+  .quiz-wrap {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .progress-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .progress-bar {
+    flex: 1;
+    height: 14px;
+    background: #eee;
+    border-radius: 99px;
+    overflow: hidden;
+  }
+
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--purple), #f093fb);
+    border-radius: 99px;
+    transition: width 0.5s ease;
+  }
+
+  .progress-label {
+    font-family: 'Fredoka One', cursive;
+    color: var(--navy);
+    font-size: 15px;
+    min-width: 48px;
+  }
+
+  .quiz-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 36px 28px;
+    box-shadow: var(--card-shadow);
+    text-align: center;
+    margin-bottom: 20px;
+    animation: slideIn 0.3s ease;
+  }
+
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(30px); }
+    to   { opacity: 1; transform: translateX(0); }
+  }
+
+  .quiz-emoji { font-size: 80px; margin-bottom: 16px; display: block; }
+
+  .quiz-question {
+    font-family: 'Fredoka One', cursive;
+    font-size: 22px;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+
+  .quiz-hint {
+    font-size: 13px;
+    color: #bbb;
+    font-weight: 700;
+    margin-bottom: 28px;
+  }
+
+  .quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .quiz-btn {
+    padding: 14px;
+    border-radius: 16px;
+    border: 3px solid #eee;
+    background: white;
+    font-family: 'Fredoka One', cursive;
+    font-size: 17px;
+    color: var(--navy);
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .quiz-btn:hover { border-color: var(--purple); transform: scale(1.03); }
+  .quiz-btn.correct { background: var(--grass); border-color: #3da84a; color: white; }
+  .quiz-btn.wrong   { background: var(--coral); border-color: #d94545; color: white; }
+
+  .quiz-feedback {
+    padding: 16px;
+    border-radius: 16px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 12px;
+    display: none;
+  }
+
+  .quiz-feedback.show { display: block; animation: popIn 0.3s ease; }
+
+  @keyframes popIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to   { transform: scale(1);   opacity: 1; }
+  }
+
+  .quiz-feedback.ok  { background: #d4edda; color: #2d6a4f; }
+  .quiz-feedback.no  { background: #fde8e8; color: #b91c1c; }
+
+  .next-btn {
+    display: block;
+    margin: 16px auto 0;
+    padding: 14px 40px;
+    background: var(--purple);
+    color: white;
+    font-family: 'Fredoka One', cursive;
+    font-size: 18px;
+    border: none;
+    border-radius: 99px;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #7c22c9;
+    transition: all 0.15s;
+  }
+
+  .next-btn:hover { transform: translateY(-2px); box-shadow: 0 7px 0 #7c22c9; }
+  .next-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #7c22c9; }
+
+  .quiz-score {
+    text-align: center;
+    padding: 40px;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--card-shadow);
+  }
+
+  .score-emoji { font-size: 80px; }
+  .score-title {
+    font-family: 'Fredoka One', cursive;
+    font-size: 32px;
+    color: var(--navy);
+    margin: 12px 0 8px;
+  }
+
+  .score-pts {
+    font-size: 16px;
+    color: #999;
+    font-weight: 700;
+  }
+
+  /* ===== LESSONS ===== */
+  .lesson-list { display: flex; flex-direction: column; gap: 14px; }
+
+  .lesson-item {
+    background: white;
+    border-radius: 20px;
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: var(--card-shadow);
+    cursor: pointer;
+    transition: all 0.2s;
+    border-left: 6px solid #ddd;
+  }
+
+  .lesson-item:hover { transform: translateX(6px); }
+  .lesson-item.done  { border-left-color: var(--grass); }
+  .lesson-item.active-lesson { border-left-color: var(--purple); }
+  .lesson-item.locked { opacity: 0.5; cursor: not-allowed; }
+
+  .lesson-icon {
+    width: 52px; height: 52px;
+    border-radius: 50%;
+    background: #f3f4f6;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px;
+    flex-shrink: 0;
+  }
+
+  .lesson-info { flex: 1; }
+  .lesson-name {
+    font-family: 'Fredoka One', cursive;
+    font-size: 18px;
+    color: var(--navy);
+    margin-bottom: 3px;
+  }
+
+  .lesson-desc { font-size: 13px; color: #aaa; font-weight: 600; }
+
+  .lesson-status {
+    font-size: 22px;
+  }
+
+  /* ===== LESSON VIEW ===== */
+  .lesson-view {
+    background: white;
+    border-radius: var(--radius);
+    padding: 30px;
+    box-shadow: var(--card-shadow);
+  }
+
+  .lesson-view h3 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 24px;
+    color: var(--navy);
+    margin-bottom: 16px;
+  }
+
+  .phrase-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    background: var(--cream);
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .phrase-en { color: var(--purple); font-family: 'Fredoka One', cursive; }
+  .phrase-pt { color: #888; }
+
+  .speak-btn {
+    background: var(--sky);
+    border: none;
+    border-radius: 50%;
+    width: 36px; height: 36px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+
+  .speak-btn:hover { transform: scale(1.2); }
+
+  /* ===== ACHIEVEMENTS ===== */
+  .achieve-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+  }
+
+  .achieve-card {
+    background: white;
+    border-radius: 20px;
+    padding: 22px 14px;
+    text-align: center;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s;
+  }
+
+  .achieve-card:hover { transform: translateY(-4px); }
+
+  .achieve-card.locked-card { opacity: 0.4; filter: grayscale(1); }
+
+  .achieve-icon { font-size: 44px; margin-bottom: 10px; }
+  .achieve-name {
+    font-family: 'Fredoka One', cursive;
+    font-size: 15px;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .achieve-desc { font-size: 11px; color: #bbb; font-weight: 700; }
+
+  /* ===== GAMES ===== */
+  .game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .game-card {
+    border-radius: var(--radius);
+    padding: 28px 20px;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+    box-shadow: var(--card-shadow);
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .game-card:hover { transform: translateY(-5px) scale(1.02); }
+  .game-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,0.08);
+    border-radius: inherit;
+  }
+
+  .game-card.g1 { background: linear-gradient(135deg, #667eea, #764ba2); box-shadow: 0 8px 0 #4a2d8a; }
+  .game-card.g2 { background: linear-gradient(135deg, #f093fb, #f5576c); box-shadow: 0 8px 0 #b03055; }
+  .game-card.g3 { background: linear-gradient(135deg, #4facfe, #00f2fe); box-shadow: 0 8px 0 #0080b0; }
+  .game-card.g4 { background: linear-gradient(135deg, #43e97b, #38f9d7); box-shadow: 0 8px 0 #1aaa70; }
+
+  .game-emoji { font-size: 52px; margin-bottom: 10px; display: block; }
+  .game-title { font-family: 'Fredoka One', cursive; font-size: 20px; margin-bottom: 4px; }
+  .game-desc   { font-size: 12px; opacity: 0.85; font-weight: 700; }
+
+  /* ===== MATCH GAME ===== */
+  .match-board {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .match-col { display: flex; flex-direction: column; gap: 10px; }
+  .match-col-title {
+    font-family: 'Fredoka One', cursive;
+    font-size: 16px;
+    color: var(--navy);
+    margin-bottom: 6px;
+    text-align: center;
+  }
+
+  .match-item {
+    padding: 12px 16px;
+    border-radius: 12px;
+    border: 3px solid #eee;
+    font-family: 'Fredoka One', cursive;
+    font-size: 15px;
+    color: var(--navy);
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s;
+    background: white;
+    box-shadow: 0 3px 0 #ddd;
+  }
+
+  .match-item:hover { border-color: var(--purple); transform: scale(1.04); }
+  .match-item.selected { border-color: var(--purple); background: #f3e8ff; }
+  .match-item.matched  { border-color: var(--grass); background: #d1fae5; color: var(--grass); }
+  .match-item.wrong-match { border-color: var(--coral); background: #fee2e2; animation: shake 0.3s ease; }
+
+  @keyframes shake {
+    0%,100% { transform: translateX(0); }
+    25%      { transform: translateX(-6px); }
+    75%      { transform: translateX(6px); }
+  }
+
+  /* ===== CONFETTI ===== */
+  .confetti-wrap {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 999;
+  }
+
+  .confetti-piece {
+    position: absolute;
+    width: 12px; height: 12px;
+    border-radius: 3px;
+    animation: fall 1.5s ease-in forwards;
+  }
+
+  @keyframes fall {
+    0%   { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 520px) {
+    .header-inner { padding: 14px 16px; }
+    .logo-text { font-size: 22px; }
+    .quiz-options { grid-template-columns: 1fr; }
+    .match-board { grid-template-columns: 1fr; }
+    .section { padding: 20px 14px 60px; }
+  }
+
+  /* ===== FLOATING STARS ===== */
+  .floating-stars {
+    position: fixed;
+    pointer-events: none;
+    z-index: 0;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .star-float {
+    position: absolute;
+    font-size: 20px;
+    opacity: 0.08;
+    animation: floatUp 10s infinite linear;
+  }
+
+  @keyframes floatUp {
+    from { transform: translateY(100vh) rotate(0deg); }
+    to   { transform: translateY(-100px) rotate(360deg); }
+  }
+</style>
+</head>
+<body>
+
+<!-- Floating Stars Background -->
+<div class="floating-stars" id="floatingStars"></div>
+
+<!-- Confetti Layer -->
+<div class="confetti-wrap" id="confetti"></div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-bg"></div>
+  <div class="header-inner">
+    <div class="logo">
+      <div class="logo-icon">🚀</div>
+      <div>
+        <div class="logo-text">Future <span>English</span></div>
+        <div style="color:rgba(255,255,255,0.7);font-size:12px;font-weight:700;">Aprendendo Inglês!</div>
+      </div>
+    </div>
+    <div class="xp-bar-wrap">
+      <div class="xp-label">⚡ XP</div>
+      <div class="xp-bar"><div class="xp-fill" id="xpFill"></div></div>
+      <div class="stars" id="starCount">⭐ 3</div>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav>
+  <div class="tab active" onclick="showTab('home')">🏠 Início</div>
+  <div class="tab" onclick="showTab('vocab')">📚 Vocabulário</div>
+  <div class="tab" onclick="showTab('lessons')">📖 Lições</div>
+  <div class="tab" onclick="showTab('quiz')">🧠 Quiz</div>
+  <div class="tab" onclick="showTab('games')">🎮 Jogos</div>
+  <div class="tab" onclick="showTab('trophies')">🏆 Troféus</div>
+</nav>
+
+<!-- ============================== HOME ============================== -->
+<div class="section active" id="home">
+  <div class="welcome-banner">
+    <h2>Hello, Superstar! 👋</h2>
+    <p>Continue sua jornada e aprenda mais inglês hoje!</p>
+  </div>
+
+  <div class="section-title">🔥 Continue de onde parou</div>
+  <div class="cards-grid">
+    <div class="card purple" onclick="showTab('lessons')">
+      <span class="badge">Novo!</span>
+      <span class="card-emoji">📖</span>
+      <div class="card-title">Lição 4</div>
+      <div class="card-sub">Colors & Shapes</div>
+    </div>
+    <div class="card coral" onclick="showTab('quiz')">
+      <span class="card-emoji">🧠</span>
+      <div class="card-title">Quiz Rápido</div>
+      <div class="card-sub">10 perguntas</div>
+    </div>
+    <div class="card green" onclick="showTab('games')">
+      <span class="card-emoji">🎮</span>
+      <div class="card-title">Jogo da Memória</div>
+      <div class="card-sub">Palavras × Figuras</div>
+    </div>
+    <div class="card blue" onclick="showTab('vocab')">
+      <span class="card-emoji">📚</span>
+      <div class="card-title">Vocabulário</div>
+      <div class="card-sub">60+ palavras</div>
+    </div>
+  </div>
+
+  <div class="section-title">📊 Seu progresso</div>
+  <div style="background:white;border-radius:var(--radius);padding:24px;box-shadow:var(--card-shadow);display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:20px;text-align:center;">
+    <div>
+      <div style="font-size:40px;">🔥</div>
+      <div style="font-family:'Fredoka One',cursive;font-size:28px;color:var(--coral);">7</div>
+      <div style="font-size:12px;color:#aaa;font-weight:700;">Dias seguidos</div>
+    </div>
+    <div>
+      <div style="font-size:40px;">⭐</div>
+      <div style="font-family:'Fredoka One',cursive;font-size:28px;color:var(--sun);">350</div>
+      <div style="font-size:12px;color:#aaa;font-weight:700;">Total de XP</div>
+    </div>
+    <div>
+      <div style="font-size:40px;">✅</div>
+      <div style="font-family:'Fredoka One',cursive;font-size:28px;color:var(--grass);">3</div>
+      <div style="font-size:12px;color:#aaa;font-weight:700;">Lições prontas</div>
+    </div>
+    <div>
+      <div style="font-size:40px;">📝</div>
+      <div style="font-family:'Fredoka One',cursive;font-size:28px;color:var(--purple);">42</div>
+      <div style="font-size:12px;color:#aaa;font-weight:700;">Palavras aprendidas</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== VOCAB ============================== -->
+<div class="section" id="vocab">
+  <div class="section-title">📚 Vocabulário</div>
+  <div class="vocab-category">
+    <button class="cat-btn active" onclick="filterVocab('all',this)">Todos</button>
+    <button class="cat-btn" onclick="filterVocab('animals',this)">🐾 Animais</button>
+    <button class="cat-btn" onclick="filterVocab('food',this)">🍎 Comidas</button>
+    <button class="cat-btn" onclick="filterVocab('colors',this)">🎨 Cores</button>
+    <button class="cat-btn" onclick="filterVocab('body',this)">🖐️ Corpo</button>
+    <button class="cat-btn" onclick="filterVocab('numbers',this)">🔢 Números</button>
+  </div>
+  <div class="vocab-grid" id="vocabGrid"></div>
+</div>
+
+<!-- ============================== LESSONS ============================== -->
+<div class="section" id="lessons">
+  <div id="lessonList">
+    <div class="section-title">📖 Lições</div>
+    <div class="lesson-list" id="lessonListEl"></div>
+  </div>
+  <div id="lessonView" style="display:none"></div>
+</div>
+
+<!-- ============================== QUIZ ============================== -->
+<div class="section" id="quiz">
+  <div class="section-title">🧠 Quiz</div>
+  <div class="quiz-wrap" id="quizWrap"></div>
+</div>
+
+<!-- ============================== GAMES ============================== -->
+<div class="section" id="games">
+  <div id="gamesHome">
+    <div class="section-title">🎮 Jogos</div>
+    <div class="game-grid">
+      <div class="game-card g1" onclick="startGame('match')">
+        <span class="game-emoji">🔗</span>
+        <div class="game-title">Conecte!</div>
+        <div class="game-desc">Une a palavra à tradução</div>
+      </div>
+      <div class="game-card g2" onclick="startGame('memory')">
+        <span class="game-emoji">🃏</span>
+        <div class="game-title">Memória</div>
+        <div class="game-desc">Encontre os pares</div>
+      </div>
+      <div class="game-card g3" onclick="startGame('spell')">
+        <span class="game-emoji">✏️</span>
+        <div class="game-title">Soletrar</div>
+        <div class="game-desc">Digite a palavra certa</div>
+      </div>
+      <div class="game-card g4" onclick="startGame('listen')">
+        <span class="game-emoji">👂</span>
+        <div class="game-title">Ouça & Escolha</div>
+        <div class="game-desc">Leia e acerte a figura</div>
+      </div>
+    </div>
+  </div>
+  <div id="gameArea" style="display:none"></div>
+</div>
+
+<!-- ============================== TROPHIES ============================== -->
+<div class="section" id="trophies">
+  <div class="section-title">🏆 Seus Troféus</div>
+  <div class="achieve-grid" id="achieveGrid"></div>
+</div>
+
+<script>
+// ==================== DATA ====================
+const vocab = [
+  {en:'Cat',pt:'Gato',emoji:'🐱',cat:'animals'},
+  {en:'Dog',pt:'Cachorro',emoji:'🐶',cat:'animals'},
+  {en:'Bird',pt:'Pássaro',emoji:'🐦',cat:'animals'},
+  {en:'Fish',pt:'Peixe',emoji:'🐟',cat:'animals'},
+  {en:'Rabbit',pt:'Coelho',emoji:'🐰',cat:'animals'},
+  {en:'Elephant',pt:'Elefante',emoji:'🐘',cat:'animals'},
+  {en:'Lion',pt:'Leão',emoji:'🦁',cat:'animals'},
+  {en:'Monkey',pt:'Macaco',emoji:'🐒',cat:'animals'},
+  {en:'Apple',pt:'Maçã',emoji:'🍎',cat:'food'},
+  {en:'Banana',pt:'Banana',emoji:'🍌',cat:'food'},
+  {en:'Pizza',pt:'Pizza',emoji:'🍕',cat:'food'},
+  {en:'Cake',pt:'Bolo',emoji:'🎂',cat:'food'},
+  {en:'Milk',pt:'Leite',emoji:'🥛',cat:'food'},
+  {en:'Bread',pt:'Pão',emoji:'🍞',cat:'food'},
+  {en:'Cookie',pt:'Biscoito',emoji:'🍪',cat:'food'},
+  {en:'Juice',pt:'Suco',emoji:'🧃',cat:'food'},
+  {en:'Red',pt:'Vermelho',emoji:'🔴',cat:'colors'},
+  {en:'Blue',pt:'Azul',emoji:'🔵',cat:'colors'},
+  {en:'Green',pt:'Verde',emoji:'🟢',cat:'colors'},
+  {en:'Yellow',pt:'Amarelo',emoji:'🟡',cat:'colors'},
+  {en:'Purple',pt:'Roxo',emoji:'🟣',cat:'colors'},
+  {en:'Orange',pt:'Laranja',emoji:'🟠',cat:'colors'},
+  {en:'Pink',pt:'Rosa',emoji:'🩷',cat:'colors'},
+  {en:'White',pt:'Branco',emoji:'⬜',cat:'colors'},
+  {en:'Head',pt:'Cabeça',emoji:'🧠',cat:'body'},
+  {en:'Eye',pt:'Olho',emoji:'👁️',cat:'body'},
+  {en:'Nose',pt:'Nariz',emoji:'👃',cat:'body'},
+  {en:'Mouth',pt:'Boca',emoji:'👄',cat:'body'},
+  {en:'Hand',pt:'Mão',emoji:'✋',cat:'body'},
+  {en:'Foot',pt:'Pé',emoji:'🦶',cat:'body'},
+  {en:'One',pt:'Um',emoji:'1️⃣',cat:'numbers'},
+  {en:'Two',pt:'Dois',emoji:'2️⃣',cat:'numbers'},
+  {en:'Three',pt:'Três',emoji:'3️⃣',cat:'numbers'},
+  {en:'Four',pt:'Quatro',emoji:'4️⃣',cat:'numbers'},
+  {en:'Five',pt:'Cinco',emoji:'5️⃣',cat:'numbers'},
+  {en:'Ten',pt:'Dez',emoji:'🔟',cat:'numbers'},
+];
+
+const lessons = [
+  {name:'Hello & Goodbye',desc:'Saudações básicas',emoji:'👋',status:'done',
+   phrases:[
+    {en:'Hello!',pt:'Olá!'},
+    {en:'Good morning!',pt:'Bom dia!'},
+    {en:'Good afternoon!',pt:'Boa tarde!'},
+    {en:'Good night!',pt:'Boa noite!'},
+    {en:'Goodbye!',pt:'Tchau!'},
+    {en:'See you later!',pt:'Até logo!'},
+    {en:'How are you?',pt:'Como você está?'},
+    {en:"I'm fine, thanks!",pt:'Estou bem, obrigado!'},
+   ]},
+  {name:'My Family',desc:'Membros da família',emoji:'👨‍👩‍👧',status:'done',
+   phrases:[
+    {en:'Mother / Mom',pt:'Mãe'},
+    {en:'Father / Dad',pt:'Pai'},
+    {en:'Brother',pt:'Irmão'},
+    {en:'Sister',pt:'Irmã'},
+    {en:'Grandmother',pt:'Avó'},
+    {en:'Grandfather',pt:'Avô'},
+    {en:'This is my family!',pt:'Essa é minha família!'},
+   ]},
+  {name:'Numbers 1–10',desc:'Contando em inglês',emoji:'🔢',status:'done',
+   phrases:[
+    {en:'One, Two, Three',pt:'Um, Dois, Três'},
+    {en:'Four, Five, Six',pt:'Quatro, Cinco, Seis'},
+    {en:'Seven, Eight, Nine, Ten',pt:'Sete, Oito, Nove, Dez'},
+    {en:'How many?',pt:'Quantos?'},
+    {en:'I have five apples.',pt:'Eu tenho cinco maçãs.'},
+   ]},
+  {name:'Colors & Shapes',desc:'Cores e formas',emoji:'🎨',status:'active',
+   phrases:[
+    {en:'Red, Blue, Green',pt:'Vermelho, Azul, Verde'},
+    {en:'Circle, Square, Triangle',pt:'Círculo, Quadrado, Triângulo'},
+    {en:'The sky is blue!',pt:'O céu é azul!'},
+    {en:'The grass is green!',pt:'A grama é verde!'},
+    {en:'What color is it?',pt:'Qual é a cor?'},
+   ]},
+  {name:'Animals',desc:'Bichos do campo e da cidade',emoji:'🐾',status:'locked',phrases:[]},
+  {name:'Food & Drinks',desc:'O que você gosta de comer?',emoji:'🍕',status:'locked',phrases:[]},
+  {name:'My School',desc:'Dentro da sala de aula',emoji:'🏫',status:'locked',phrases:[]},
+  {name:'Body Parts',desc:'Partes do corpo',emoji:'🖐️',status:'locked',phrases:[]},
+];
+
+const quizData = [
+  {emoji:'🐱',question:'What is this animal?',hint:'It says meow!',options:['Cat','Dog','Bird','Fish'],answer:'Cat'},
+  {emoji:'🍎',question:'What is this fruit?',hint:'It\'s red and sweet!',options:['Banana','Orange','Apple','Grape'],answer:'Apple'},
+  {emoji:'🔵',question:'What color is this?',hint:'Like the sky!',options:['Red','Blue','Green','Yellow'],answer:'Blue'},
+  {emoji:'🐶',question:'What is this animal?',hint:'It barks!',options:['Cat','Rabbit','Dog','Lion'],answer:'Dog'},
+  {emoji:'🍌',question:'What is this fruit?',hint:'Monkeys love it!',options:['Apple','Banana','Pizza','Milk'],answer:'Banana'},
+  {emoji:'🟢',question:'What color is this?',hint:'Like the grass!',options:['Blue','Red','Purple','Green'],answer:'Green'},
+  {emoji:'🐘',question:'What is this animal?',hint:'Very big with a long nose!',options:['Elephant','Lion','Monkey','Dog'],answer:'Elephant'},
+  {emoji:'🍕',question:'What is this food?',hint:'Italians love it!',options:['Bread','Pizza','Cake','Cookie'],answer:'Pizza'},
+  {emoji:'✋',question:'What is this body part?',hint:'You wave with it!',options:['Foot','Eye','Head','Hand'],answer:'Hand'},
+  {emoji:'1️⃣',question:'What number is this?',hint:'It\'s the first!',options:['Two','Three','One','Five'],answer:'One'},
+];
+
+const achievements = [
+  {name:'First Step',desc:'Complete sua 1ª lição',emoji:'👟',unlocked:true},
+  {name:'Word Wizard',desc:'Aprenda 10 palavras',emoji:'🧙',unlocked:true},
+  {name:'Quiz Star',desc:'Acerte 5 seguidas',emoji:'⭐',unlocked:true},
+  {name:'7-Day Streak',desc:'7 dias consecutivos',emoji:'🔥',unlocked:false},
+  {name:'Polyglot Kid',desc:'Complete 5 lições',emoji:'🌍',unlocked:false},
+  {name:'Speed Runner',desc:'Quiz em menos de 1min',emoji:'⚡',unlocked:false},
+  {name:'Perfect Score',desc:'10/10 no quiz',emoji:'💯',unlocked:false},
+  {name:'Champion',desc:'Desbloqueie tudo!',emoji:'🏆',unlocked:false},
+];
+
+// ==================== STATE ====================
+let xp = 350;
+let stars = 3;
+let quizIndex = 0;
+let quizScore = 0;
+let quizAnswered = false;
+let currentVocabFilter = 'all';
+
+// ==================== INIT ====================
+window.onload = () => {
+  renderFloatingStars();
+  renderVocab();
+  renderLessons();
+  renderQuiz();
+  renderAchievements();
+};
+
+// ==================== TABS ====================
+function showTab(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  const tabs = document.querySelectorAll('.tab');
+  const map = ['home','vocab','lessons','quiz','games','trophies'];
+  tabs[map.indexOf(id)].classList.add('active');
+
+  // reset games
+  if (id === 'games') {
+    document.getElementById('gamesHome').style.display = '';
+    document.getElementById('gameArea').style.display = 'none';
+  }
+  // reset lessons view
+  if (id === 'lessons') {
+    document.getElementById('lessonList').style.display = '';
+    document.getElementById('lessonView').style.display = 'none';
+  }
+}
+
+// ==================== FLOATING STARS ====================
+function renderFloatingStars() {
+  const wrap = document.getElementById('floatingStars');
+  const emojis = ['⭐','🌟','✨','🎈','🚀','💫'];
+  for (let i = 0; i < 14; i++) {
+    const el = document.createElement('div');
+    el.className = 'star-float';
+    el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.animationDuration = (8 + Math.random() * 8) + 's';
+    el.style.animationDelay = (Math.random() * 10) + 's';
+    wrap.appendChild(el);
+  }
+}
+
+// ==================== VOCAB ====================
+function renderVocab() {
+  const grid = document.getElementById('vocabGrid');
+  const items = currentVocabFilter === 'all' ? vocab : vocab.filter(v => v.cat === currentVocabFilter);
+  grid.innerHTML = items.map(v => `
+    <div class="vocab-card" onclick="speakWord('${v.en}')">
+      <div class="vocab-emoji">${v.emoji}</div>
+      <div class="vocab-en">${v.en}</div>
+      <div class="vocab-pt">${v.pt}</div>
+    </div>
+  `).join('');
+}
+
+function filterVocab(cat, btn) {
+  currentVocabFilter = cat;
+  document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderVocab();
+}
+
+// ==================== LESSONS ====================
+function renderLessons() {
+  document.getElementById('lessonListEl').innerHTML = lessons.map((l, i) => `
+    <div class="lesson-item ${l.status}" onclick="${l.status !== 'locked' ? `openLesson(${i})` : ''}">
+      <div class="lesson-icon">${l.emoji}</div>
+      <div class="lesson-info">
+        <div class="lesson-name">${l.name}</div>
+        <div class="lesson-desc">${l.desc}</div>
+      </div>
+      <div class="lesson-status">
+        ${l.status === 'done' ? '✅' : l.status === 'active' ? '▶️' : '🔒'}
+      </div>
+    </div>
+  `).join('');
+}
+
+function openLesson(i) {
+  const l = lessons[i];
+  document.getElementById('lessonList').style.display = 'none';
+  const view = document.getElementById('lessonView');
+  view.style.display = '';
+  view.innerHTML = `
+    <button onclick="backToLessons()" style="margin-bottom:16px;background:none;border:none;font-family:'Fredoka One',cursive;font-size:16px;color:var(--purple);cursor:pointer;">← Voltar</button>
+    <div class="lesson-view">
+      <h3>${l.emoji} ${l.name}</h3>
+      ${l.phrases.map(p => `
+        <div class="phrase-row">
+          <span class="phrase-en">${p.en}</span>
+          <button class="speak-btn" onclick="speakWord('${p.en.replace(/'/g,"\\'")}')">🔊</button>
+          <span class="phrase-pt">${p.pt}</span>
+        </div>
+      `).join('')}
+      <button class="next-btn" style="margin-top:24px;" onclick="lessonDone()">Concluir Lição 🎉</button>
+    </div>
+  `;
+}
+
+function backToLessons() {
+  document.getElementById('lessonList').style.display = '';
+  document.getElementById('lessonView').style.display = 'none';
+}
+
+function lessonDone() {
+  addXP(50);
+  triggerConfetti();
+  backToLessons();
+}
+
+// ==================== QUIZ ====================
+function renderQuiz() {
+  const wrap = document.getElementById('quizWrap');
+  if (quizIndex >= quizData.length) {
+    const pct = Math.round(quizScore / quizData.length * 100);
+    wrap.innerHTML = `
+      <div class="quiz-score">
+        <div class="score-emoji">${pct === 100 ? '🏆' : pct >= 70 ? '🌟' : '💪'}</div>
+        <div class="score-title">${pct === 100 ? 'Perfeito!' : pct >= 70 ? 'Muito bem!' : 'Continue tentando!'}</div>
+        <div class="score-pts">${quizScore} de ${quizData.length} corretas • +${quizScore * 10} XP</div>
+        <button class="next-btn" style="margin-top:24px;" onclick="resetQuiz()">Jogar Novamente 🔁</button>
+      </div>
+    `;
+    addXP(quizScore * 10);
+    if (pct === 100) triggerConfetti();
+    return;
+  }
+
+  const q = quizData[quizIndex];
+  const prog = Math.round(quizIndex / quizData.length * 100);
+
+  wrap.innerHTML = `
+    <div class="progress-row">
+      <div class="progress-bar"><div class="progress-fill" style="width:${prog}%"></div></div>
+      <div class="progress-label">${quizIndex}/${quizData.length}</div>
+    </div>
+    <div class="quiz-card">
+      <span class="quiz-emoji">${q.emoji}</span>
+      <div class="quiz-question">${q.question}</div>
+      <div class="quiz-hint">💡 ${q.hint}</div>
+      <div class="quiz-options">
+        ${q.options.map(opt => `
+          <button class="quiz-btn" onclick="answerQuiz('${opt}',this)">${opt}</button>
+        `).join('')}
+      </div>
+    </div>
+    <div class="quiz-feedback" id="qFeedback"></div>
+  `;
+  quizAnswered = false;
+}
+
+function answerQuiz(answer, btn) {
+  if (quizAnswered) return;
+  quizAnswered = true;
+  const q = quizData[quizIndex];
+  const feedback = document.getElementById('qFeedback');
+  const correct = answer === q.answer;
+  btn.classList.add(correct ? 'correct' : 'wrong');
+  if (correct) {
+    quizScore++;
+    feedback.textContent = '🎉 Correto! Muito bem!';
+    feedback.className = 'quiz-feedback show ok';
+    speakWord(q.answer);
+  } else {
+    document.querySelectorAll('.quiz-btn').forEach(b => {
+      if (b.textContent === q.answer) b.classList.add('correct');
+    });
+    feedback.textContent = `❌ A resposta certa é: ${q.answer}`;
+    feedback.className = 'quiz-feedback show no';
+  }
+
+  const nextBtn = document.createElement('button');
+  nextBtn.className = 'next-btn';
+  nextBtn.textContent = quizIndex + 1 >= quizData.length ? 'Ver resultado 🏆' : 'Próxima ➡️';
+  nextBtn.onclick = () => { quizIndex++; renderQuiz(); };
+  document.getElementById('qFeedback').after(nextBtn);
+}
+
+function resetQuiz() {
+  quizIndex = 0;
+  quizScore = 0;
+  renderQuiz();
+}
+
+// ==================== ACHIEVEMENTS ====================
+function renderAchievements() {
+  document.getElementById('achieveGrid').innerHTML = achievements.map(a => `
+    <div class="achieve-card ${a.unlocked ? '' : 'locked-card'}">
+      <div class="achieve-icon">${a.emoji}</div>
+      <div class="achieve-name">${a.name}</div>
+      <div class="achieve-desc">${a.unlocked ? a.desc : '🔒 Bloqueado'}</div>
+    </div>
+  `).join('');
+}
+
+// ==================== GAMES ====================
+function startGame(type) {
+  document.getElementById('gamesHome').style.display = 'none';
+  const area = document.getElementById('gameArea');
+  area.style.display = '';
+
+  if (type === 'match') renderMatchGame(area);
+  else if (type === 'memory') renderMemoryGame(area);
+  else if (type === 'spell') renderSpellGame(area);
+  else if (type === 'listen') renderListenGame(area);
+}
+
+function backToGames() {
+  document.getElementById('gamesHome').style.display = '';
+  document.getElementById('gameArea').style.display = 'none';
+}
+
+// --- MATCH GAME ---
+function renderMatchGame(area) {
+  const pairs = [
+    {en:'Cat',pt:'Gato'},
+    {en:'Dog',pt:'Cachorro'},
+    {en:'Apple',pt:'Maçã'},
+    {en:'Blue',pt:'Azul'},
+    {en:'Hand',pt:'Mão'},
+    {en:'Fish',pt:'Peixe'},
+  ];
+  const ptShuffled = [...pairs].sort(() => Math.random() - 0.5);
+  let selected = null;
+  let matched = 0;
+
+  function render() {
+    area.innerHTML = `
+      <button onclick="backToGames()" style="margin-bottom:16px;background:none;border:none;font-family:'Fredoka One',cursive;font-size:16px;color:var(--purple);cursor:pointer;">← Jogos</button>
+      <div class="section-title">🔗 Conecte a Palavra!</div>
+      <div class="match-board">
+        <div class="match-col">
+          <div class="match-col-title">English 🇬🇧</div>
+          ${pairs.map((p, i) => `<div class="match-item" id="en-${i}" data-type="en" data-idx="${i}" onclick="selectMatch(this)">${p.en}</div>`).join('')}
+        </div>
+        <div class="match-col">
+          <div class="match-col-title">Português 🇧🇷</div>
+          ${ptShuffled.map((p, i) => {
+            const origIdx = pairs.findIndex(x => x.en === p.en);
+            return `<div class="match-item" id="pt-${i}" data-type="pt" data-idx="${origIdx}" onclick="selectMatch(this)">${p.pt}</div>`;
+          }).join('')}
+        </div>
+      </div>
+    `;
+
+    window.selectMatch = function(el) {
+      if (el.classList.contains('matched')) return;
+      if (!selected) {
+        el.classList.add('selected');
+        selected = el;
+        return;
+      }
+      if (selected === el) { el.classList.remove('selected'); selected = null; return; }
+      if (selected.dataset.type === el.dataset.type) {
+        selected.classList.remove('selected');
+        selected = el;
+        el.classList.add('selected');
+        return;
+      }
+      if (selected.dataset.idx === el.dataset.idx) {
+        selected.classList.remove('selected');
+        selected.classList.add('matched');
+        el.classList.add('matched');
+        selected = null;
+        matched++;
+        if (matched === pairs.length) {
+          addXP(30);
+          triggerConfetti();
+          setTimeout(() => {
+            area.innerHTML = `
+              <div class="quiz-score">
+                <div class="score-emoji">🎉</div>
+                <div class="score-title">Você conectou tudo!</div>
+                <div class="score-pts">+30 XP ganhos!</div>
+                <button class="next-btn" style="margin-top:24px;" onclick="startGame('match')">Jogar Novamente</button>
+                <button class="next-btn" style="margin-top:10px;background:#aaa;box-shadow:0 5px 0 #888;" onclick="backToGames()">Outros Jogos</button>
+              </div>
+            `;
+          }, 800);
+        }
+      } else {
+        el.classList.add('wrong-match');
+        selected.classList.add('wrong-match');
+        const s = selected; selected = null;
+        setTimeout(() => { el.classList.remove('wrong-match'); s.classList.remove('wrong-match','selected'); }, 600);
+      }
+    };
+  }
+
+  render();
+}
+
+// --- MEMORY GAME ---
+function renderMemoryGame(area) {
+  const pairs = [
+    {en:'Cat',emoji:'🐱'},{en:'Dog',emoji:'🐶'},{en:'Apple',emoji:'🍎'},
+    {en:'Fish',emoji:'🐟'},{en:'Cake',emoji:'🎂'},{en:'Bird',emoji:'🐦'},
+  ];
+  const cards = [...pairs, ...pairs].sort(() => Math.random() - 0.5).map((c, i) => ({...c, id: i, flipped: false, matched: false}));
+  let first = null, second = null, lock = false, moves = 0;
+
+  function render() {
+    area.innerHTML = `
+      <button onclick="backToGames()" style="margin-bottom:16px;background:none;border:none;font-family:'Fredoka One',cursive;font-size:16px;color:var(--purple);cursor:pointer;">← Jogos</button>
+      <div class="section-title">🃏 Jogo da Memória <span style="font-size:15px;color:#aaa;">Movimentos: ${moves}</span></div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:500px;margin:0 auto;">
+        ${cards.map(c => `
+          <div onclick="flipCard(${c.id})" style="
+            aspect-ratio:1;border-radius:14px;cursor:pointer;
+            display:flex;align-items:center;justify-content:center;
+            font-size:${c.flipped || c.matched ? '32px' : '28px'};
+            background:${c.matched ? '#d1fae5' : c.flipped ? 'white' : 'linear-gradient(135deg,#667eea,#764ba2)'};
+            border:3px solid ${c.matched ? 'var(--grass)' : c.flipped ? 'var(--purple)' : 'transparent'};
+            box-shadow:0 4px 0 ${c.matched ? '#3da84a' : '#333'};
+            transition:all 0.3s;
+          ">${c.flipped || c.matched ? (c.matched ? c.emoji : c.emoji + '<br><span style="font-size:11px;font-family:Fredoka One,cursive;color:var(--navy)">' + c.en + '</span>') : '❓'}</div>
+        `).join('')}
+      </div>
+    `;
+    window.flipCard = function(id) {
+      if (lock || cards[id].flipped || cards[id].matched) return;
+      cards[id].flipped = true;
+      render();
+      if (!first) { first = cards[id]; return; }
+      second = cards[id]; lock = true; moves++;
+      if (first.en === second.en && first.id !== second.id) {
+        cards[first.id].matched = cards[second.id].matched = true;
+        first = second = null; lock = false;
+        render();
+        if (cards.every(c => c.matched)) {
+          addXP(40); triggerConfetti();
+          setTimeout(() => {
+            area.innerHTML = `<div class="quiz-score"><div class="score-emoji">🃏</div><div class="score-title">Parabéns! Você memorizou tudo!</div><div class="score-pts">${moves} movimentos • +40 XP</div><button class="next-btn" style="margin-top:24px;" onclick="renderMemoryGame(document.getElementById('gameArea'))">Jogar Novamente</button></div>`;
+          }, 600);
+        }
+      } else {
+        setTimeout(() => {
+          cards[first.id].flipped = cards[second.id].flipped = false;
+          first = second = null; lock = false; render();
+        }, 900);
+      }
+    };
+  }
+  render();
+}
+
+// --- SPELL GAME ---
+function renderSpellGame(area) {
+  const words = vocab.filter(v => v.en.length <= 6).sort(() => Math.random() - 0.5).slice(0, 8);
+  let idx = 0, score = 0;
+
+  function render() {
+    if (idx >= words.length) {
+      addXP(score * 15);
+      area.innerHTML = `<div class="quiz-score"><div class="score-emoji">✏️</div><div class="score-title">${score}/${words.length} Corretas!</div><div class="score-pts">+${score*15} XP ganhos!</div><button class="next-btn" style="margin-top:24px;" onclick="startGame('spell')">Jogar Novamente</button><button class="next-btn" style="margin-top:10px;background:#aaa;box-shadow:0 5px 0 #888;" onclick="backToGames()">Outros Jogos</button></div>`;
+      if (score === words.length) triggerConfetti();
+      return;
+    }
+    const w = words[idx];
+    area.innerHTML = `
+      <button onclick="backToGames()" style="margin-bottom:16px;background:none;border:none;font-family:'Fredoka One',cursive;font-size:16px;color:var(--purple);cursor:pointer;">← Jogos</button>
+      <div class="section-title">✏️ Soletrar! (${idx+1}/${words.length})</div>
+      <div class="quiz-card" style="max-width:500px;margin:0 auto;">
+        <span class="quiz-emoji">${w.emoji}</span>
+        <div class="quiz-question">Como se escreve em inglês?</div>
+        <div class="quiz-hint">💡 ${w.pt}</div>
+        <input id="spellInput" placeholder="Digite em inglês..." style="width:100%;padding:14px;border-radius:14px;border:3px solid #eee;font-family:'Fredoka One',cursive;font-size:20px;text-align:center;margin:12px 0;outline:none;" onkeydown="if(event.key==='Enter')checkSpell()">
+        <button class="next-btn" onclick="checkSpell()">Verificar ✅</button>
+      </div>
+      <div id="spellFeedback" class="quiz-feedback"></div>
+    `;
+    document.getElementById('spellInput').focus();
+    window.checkSpell = function() {
+      const val = document.getElementById('spellInput').value.trim();
+      const fb = document.getElementById('spellFeedback');
+      if (val.toLowerCase() === w.en.toLowerCase()) {
+        score++;
+        fb.textContent = '🎉 Correto!';
+        fb.className = 'quiz-feedback show ok';
+        speakWord(w.en);
+      } else {
+        fb.textContent = `❌ A resposta é: ${w.en}`;
+        fb.className = 'quiz-feedback show no';
+      }
+      const btn = document.createElement('button');
+      btn.className = 'next-btn';
+      btn.textContent = idx + 1 >= words.length ? 'Ver resultado 🏆' : 'Próxima ➡️';
+      btn.onclick = () => { idx++; render(); };
+      fb.after(btn);
+      document.getElementById('spellInput').disabled = true;
+    };
+  }
+  render();
+}
+
+// --- LISTEN GAME ---
+function renderListenGame(area) {
+  const items = vocab.filter(v=>['animals','food'].includes(v.cat)).sort(()=>Math.random()-0.5).slice(0,6);
+  let idx=0, score=0;
+
+  function render() {
+    if (idx >= items.length) {
+      addXP(score*12);
+      area.innerHTML = `<div class="quiz-score"><div class="score-emoji">👂</div><div class="score-title">${score}/${items.length} Corretas!</div><div class="score-pts">+${score*12} XP</div><button class="next-btn" style="margin-top:24px;" onclick="startGame('listen')">Jogar Novamente</button><button class="next-btn" style="margin-top:10px;background:#aaa;box-shadow:0 5px 0 #888;" onclick="backToGames()">Outros Jogos</button></div>`;
+      if (score===items.length) triggerConfetti();
+      return;
+    }
+    const w = items[idx];
+    const opts = [w, ...vocab.filter(v=>v.en!==w.en).sort(()=>Math.random()-0.5).slice(0,3)].sort(()=>Math.random()-0.5);
+    let answered = false;
+    area.innerHTML = `
+      <button onclick="backToGames()" style="margin-bottom:16px;background:none;border:none;font-family:'Fredoka One',cursive;font-size:16px;color:var(--purple);cursor:pointer;">← Jogos</button>
+      <div class="section-title">👂 Ouça e Escolha! (${idx+1}/${items.length})</div>
+      <div class="quiz-card" style="max-width:500px;margin:0 auto;">
+        <button onclick="speakWord('${w.en}')" style="font-size:60px;background:linear-gradient(135deg,#667eea,#764ba2);border:none;border-radius:50%;width:100px;height:100px;cursor:pointer;box-shadow:0 6px 0 #4a2d8a;margin-bottom:16px;">🔊</button>
+        <div class="quiz-question">Qual é esta palavra?</div>
+        <div class="quiz-hint">Clique no alto-falante para ouvir!</div>
+        <div class="quiz-options" style="margin-top:20px;">
+          ${opts.map(o=>`<button class="quiz-btn" onclick="checkListen(this,'${o.en}','${w.en}',${idx})">${o.emoji} ${o.en}</button>`).join('')}
+        </div>
+      </div>
+      <div id="listenFeedback" class="quiz-feedback"></div>
+    `;
+    speakWord(w.en);
+    window.checkListen = function(btn, chosen, correct, qidx) {
+      if (answered || qidx !== idx) return;
+      answered = true;
+      const fb = document.getElementById('listenFeedback');
+      if (chosen === correct) {
+        score++;
+        btn.classList.add('correct');
+        fb.textContent = '🎉 Correto!';
+        fb.className = 'quiz-feedback show ok';
+      } else {
+        btn.classList.add('wrong');
+        document.querySelectorAll('.quiz-btn').forEach(b=>{ if(b.textContent.includes(correct)) b.classList.add('correct'); });
+        fb.textContent = `❌ Era: ${correct}`;
+        fb.className = 'quiz-feedback show no';
+      }
+      const nxt = document.createElement('button');
+      nxt.className = 'next-btn';
+      nxt.textContent = idx+1 >= items.length ? 'Ver resultado 🏆' : 'Próxima ➡️';
+      nxt.onclick = () => { idx++; render(); };
+      fb.after(nxt);
+    };
+  }
+  render();
+}
+
+// ==================== UTILS ====================
+function speakWord(word) {
+  if (!window.speechSynthesis) return;
+  const u = new SpeechSynthesisUtterance(word);
+  u.lang = 'en-US';
+  u.rate = 0.85;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+
+function addXP(amount) {
+  xp += amount;
+  const fill = document.getElementById('xpFill');
+  const pct = Math.min((xp % 200) / 200 * 100, 100);
+  if (fill) fill.style.width = pct + '%';
+  const sc = document.getElementById('starCount');
+  stars = Math.floor(xp / 100);
+  if (sc) sc.textContent = '⭐ ' + stars;
+}
+
+function triggerConfetti() {
+  const wrap = document.getElementById('confetti');
+  const colors = ['#FFD93D','#FF6B6B','#6BCB77','#6EC6F5','#A855F7','#f093fb'];
+  wrap.innerHTML = '';
+  for (let i = 0; i < 60; i++) {
+    const el = document.createElement('div');
+    el.className = 'confetti-piece';
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.top = '-20px';
+    el.style.background = colors[Math.floor(Math.random() * colors.length)];
+    el.style.animationDelay = Math.random() * 0.8 + 's';
+    el.style.animationDuration = (1 + Math.random()) + 's';
+    el.style.transform = `rotate(${Math.random()*360}deg)`;
+    wrap.appendChild(el);
+  }
+  setTimeout(() => wrap.innerHTML = '', 2500);
+}
+</script>
+</body>
+</html>
